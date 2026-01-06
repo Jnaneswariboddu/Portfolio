@@ -1,0 +1,106 @@
+
+  /* GENERAL */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #111827;
+  text-align: center;
+}
+
+/* HERO SECTION - VERY BIG */
+.hero {
+  background-color: #0f172a;
+  color: white;
+  padding: 150px 20px;
+}
+
+.hero h1 {
+  font-size: 64px;   /* BIG NAME */
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  font-size: 22px;
+  padding: 18px 40px;
+  background-color: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ABOUT SECTION - BIG */
+#about {
+  padding: 100px 20px;
+}
+
+#about h2 {
+  font-size: 44px;
+}
+
+#about p {
+  font-size: 22px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* PROJECTS SECTION - VERY BIG CARDS */
+#projects {
+  padding: 120px 20px;
+  background-color: #e5e7eb;
+}
+
+#projects h2 {
+  font-size: 44px;
+  margin-bottom: 60px;
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 350px;          /* BIG CARD */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;         /* BIG IMAGE */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 26px;
+  margin: 15px 0;
+}
+
+.card p {
+  font-size: 20px;
+}
+
+/* FOOTER - BIG */
+footer {
+  background-color: #111827;
+  color: white;
+  padding: 60px 20px;
+  font-size: 20px;
+}
+
+footer i {
+  font-size: 32px;
+  margin: 0 15px;
+}
